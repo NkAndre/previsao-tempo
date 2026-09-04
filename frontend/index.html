@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Previsão do Tempo</title>
+    <link rel="shortcut icon" href="./css/assets/iconeClima.png" type="image/x-icon">
+
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+    <main class="weather-container">
+        <!-- Caixa de Pesquisa -->
+        <section class="search-box">
+            <input type="text" placeholder="Buscar cidade..." id="search-input">
+            <button id="search-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </section>
+        <section class="weather-info">
+            <h1 class="location" id="city-name"></h1>
+            <p class="date" id="current-date"></p>
+
+            <!-- O ícone do FontAwesome deve ser injetado aqui via JS usando o innerHTML -->
+            <div class="weather-icon" id="weather-icon-container"></div>
+
+            <h2 class="temperature" id="temp-display"></h2>
+            <p class="description" id="weather-desc"></p>
+        </section>
+        <section class="weather-details">
+            <div class="detail-item">
+                <i class="fa-solid fa-droplet"></i>
+                <div class="detail-text">
+                    <span id="humidity-display"></span>
+                    <label>Umidade</label>
+                </div>
+            </div>
+            <div class="detail-item">
+                <i class="fa-solid fa-wind"></i>
+                <div class="detail-text">
+                    <span id="wind-display"></span>
+                    <label>Vento</label>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script type="module" src="js/weather.js"></script>
+</body>
+
+</html>
