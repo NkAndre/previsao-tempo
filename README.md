@@ -18,8 +18,11 @@ O projeto permite pesquisar uma cidade e visualizar informações meteorológica
 ## 🛠️ Tecnologias utilizadas
 
 ### Backend
-
-- Java
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=java" />
+  </a>
+</p>
 - Java HttpClient
 - HTTP Server
 - API REST
@@ -27,9 +30,12 @@ O projeto permite pesquisar uma cidade e visualizar informações meteorológica
 
 ### Frontend
 
-- HTML5
-- CSS3
-- JavaScript
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,js" />
+  </a>
+</p>
+
 - ES6 Modules
 - Fetch API
 - Font Awesome
@@ -135,6 +141,5 @@ previsao-tempo/
 ---
 
 ## 👨‍💻 Autor
-André Santos - backend Developer
 
 Desenvolvido por **André** 💻
