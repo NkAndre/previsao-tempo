@@ -23,6 +23,8 @@ O projeto permite pesquisar uma cidade e visualizar informações meteorológica
     <img src="https://skillicons.dev/icons?i=java" />
   </a>
 </p>
+
+
 - Java HttpClient
 - HTTP Server
 - API REST
